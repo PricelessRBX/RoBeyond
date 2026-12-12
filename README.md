@@ -114,10 +114,10 @@ RoBeyond is an independent project and is **not affiliated with, endorsed by, or
 ## Community
 
 <div align="center">
-  <a href="https://discord.gg/pF746WX5gr">
+  <a href="https://discord.com/invite/YQzKBynU3x">
     <img src="header/icons/discord-round.svg" width="56" height="56" alt="Join the RoBeyond Discord community">
   </a>
-  <p><a href="https://discord.gg/pF746WX5gr"><strong>Join the RoBeyond Discord</strong></a></p>
+  <p><a href="https://discord.com/invite/YQzKBynU3x"><strong>Join the RoBeyond Discord</strong></a></p>
   <sub>Follow development, share feedback, and connect with the community.</sub>
 </div>
 
