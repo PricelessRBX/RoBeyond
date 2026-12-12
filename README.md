@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="header/Headerv2.png" width="500" alt="RoBeyond Logo">
+<img src="header/Headerv2.png" width="800" alt="RoBeyond Logo">
 
 <p>A Roblox browser extension that adds quality of life features and makes your Roblox experience better.</p>
 
