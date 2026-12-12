@@ -1,15 +1,13 @@
 
 <div align="center">
 
-<img src="header/Headerv2.png" width="140" alt="RoBeyond Logo">
+<img src="header/Headerv2.png" width="500" alt="RoBeyond Logo">
 
-# RoBeyond
-
-A Roblox browser extension that adds quality of life features and makes your Roblox experience better.
+<p>A Roblox browser extension that adds quality of life features and makes your Roblox experience better.</p>
 
 <img src="https://img.shields.io/badge/version-0.18.0-30363d?style=flat-square&labelColor=161b22">
 <img src="https://img.shields.io/badge/status-in%20development-30363d?style=flat-square&labelColor=161b22">
 
-Not affiliated with the Roblox Corporation.
+<p>Not affiliated with the Roblox Corporation.</p>
 
 </div>
