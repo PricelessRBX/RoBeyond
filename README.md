@@ -1,13 +1,15 @@
 
 <div align="center">
 
+<img src="./logo.png" width="140" alt="RoBeyond Logo">
+
 # RoBeyond
 
-RoBeyond is a Roblox browser extension that adds quality of life features and makes your Roblox experience better.
+A Roblox browser extension that adds quality of life features and makes your Roblox experience better.
+
+<img src="https://img.shields.io/badge/version-0.18.0-30363d?style=flat-square&labelColor=161b22">
+<img src="https://img.shields.io/badge/status-in%20development-30363d?style=flat-square&labelColor=161b22">
 
 Not affiliated with the Roblox Corporation.
-
-<img src="https://img.shields.io/badge/version-0.18.0-blue?style=for-the-badge">
-<img src="https://img.shields.io/badge/status-In%20Development-yellow?style=for-the-badge">
 
 </div>
