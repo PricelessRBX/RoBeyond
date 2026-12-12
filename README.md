@@ -15,7 +15,8 @@
     <a href="#about">About</a> ·
     <a href="#features">Features</a> ·
     <a href="#development-status">Development</a> ·
-    <a href="#disclaimer">Disclaimer</a>
+    <a href="#disclaimer">Disclaimer</a> ·
+    <a href="#socials">Socials</a>
   </p>
 
 </div>
@@ -58,6 +59,15 @@ Ideas, feedback, and bug reports are welcome. If you have a suggestion that coul
 RoBeyond is an independent project and is **not affiliated with, endorsed by, or sponsored by Roblox Corporation**. Roblox is a trademark of Roblox Corporation.
 
 ---
+
+## Socials
+
+<div align="center">
+  <a href="https://discord.gg/pF746WX5gr">
+    <img src="header/icons/discord.png" width="64" height="64" alt="Join the RoBeyond Discord server" style="border-radius: 50%;">
+  </a>
+  <p><a href="https://discord.gg/pF746WX5gr"><strong>Join the RoBeyond Discord</strong></a></p>
+</div>
 
 <div align="center">
   <sub>Built for a better Roblox browsing experience · RoBeyond</sub>
