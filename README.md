@@ -64,7 +64,7 @@ RoBeyond is an independent project and is **not affiliated with, endorsed by, or
 
 <div align="center">
   <a href="https://discord.gg/pF746WX5gr">
-    <img src="header/icons/discord-circle.svg" width="64" height="64" alt="Discord">
+    <img src="header/icons/discord.png" width="64" height="64" alt="Discord">
   </a>
 </div>
 
